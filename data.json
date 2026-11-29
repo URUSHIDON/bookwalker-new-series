@@ -460,7 +460,7 @@
       "registered_at": "2026-11-25",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/fbda93c81404a1abe94d0fa52915d4d/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/a66fd8213f6f3d8331487b88ca64959/t_700x780.jpg"
     },
     {
       "title": "裏異世界のオシオキ六道　罪人ヒロインは今日もピンチ【フルカラー分冊版】 1",
@@ -502,7 +502,7 @@
       "registered_at": "2026-11-24",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/3b69dec255bf73984348fc4a2c59b8d/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/71a981f82c325d863b4ed8fe0fe06e1/t_700x780.jpg"
     },
     {
       "title": "グランドジャンプ 2027 No.1",
@@ -544,7 +544,7 @@
       "registered_at": "2026-11-24",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/772d0864ce1dbdbb414b3d00995b9e8/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/140ff492d42935b5db4d51e15466194/t_700x780.jpg"
     },
     {
       "title": "混血の魔女【フルカラー分冊版】 1",
@@ -572,7 +572,7 @@
       "registered_at": "2026-11-24",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/4492106797133997e84e83c5f211ee8/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/f4b099e4184ba790f94ed569e00c106/t_700x780.jpg"
     },
     {
       "title": "ハーレムオフィス(秘)業務報告ー無能扱いされてた俺が毎日、誘惑されてますー【フルカラー分冊版】 1",
@@ -628,7 +628,7 @@
       "registered_at": "2026-11-24",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/bf085c222f01bd80f143e8750a1c9f6/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/77bb9940ae749d801046117d3059a29/t_700x780.jpg"
     },
     {
       "title": "推しが死んでも繋がりたい【単行本版】１【電子限定】",
@@ -711,7 +711,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-11-28",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/a2aa701a2bac57babe481c91479a7c3/t_700x780.jpg"
     },
     {
@@ -949,7 +949,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-11-28",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/4aa43174957070bcb74588bf39c01da/t_700x780.jpg"
     },
     {
@@ -1047,7 +1047,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-11-28",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/78f0a0d52a9b66b4c6442755c20c7ce/t_700x780.jpg"
     },
     {
@@ -3627,6 +3627,20 @@
       "image": "https://c.bookwalker.jp/e0c8e6eba42daab21a4fc33167df11e/t_700x780.jpg"
     },
     {
+      "title": "迷宮クソたわけ（１）",
+      "url": "https://bookwalker.jp/de9f096234-9ac7-4daa-a13c-5471d99fe48c/",
+      "publisher": "BookBase",
+      "label": "ダンガンコミックス",
+      "category": "マンガ",
+      "series": "迷宮クソたわけ（ダンガンコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-11-29",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/e1e40c8c85ed6aac214df032587d7fe/t_700x780.jpg"
+    },
+    {
       "title": "夢の続きで待ってて 単行本版 1",
       "url": "https://bookwalker.jp/de4735758b-9792-487b-b86f-a67ccebb504b/",
       "publisher": "集英社",
@@ -3957,7 +3971,7 @@
       "label": "ZERO-SUMコミックス",
       "category": "話・連載（マンガ）",
       "series": "婚約破棄された令嬢は変人公爵に嫁がされる　王太子が迎えにきたけど、夫がかわゆすぎてそれどころじゃない　【連載版】（ZERO-SUMコミックス）",
-      "price": "150",
+      "price": "0",
       "release_date": "2026-11-01",
       "registered_at": "2026-10-28",
       "is_v1": true,
@@ -13617,7 +13631,7 @@
       "label": "サイコミ×裏少年サンデーコミックス",
       "category": "マンガ",
       "series": "愛はいらない 恋させてよ（サイコミ×裏少年サンデーコミックス）",
-      "price": "0",
+      "price": "650",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-15",
       "is_v1": true,
@@ -13631,7 +13645,7 @@
       "label": "異世界ヒロインファンタジー",
       "category": "マンガ",
       "series": "あくまで、婚約任務です！～宿敵公爵様はスパイ令嬢を逃がさない～（異世界ヒロインファンタジー）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-20",
       "is_v1": true,
@@ -13645,7 +13659,7 @@
       "label": "モンスター文庫",
       "category": "ライトノベル",
       "series": "鬱ゲー世界で、年上ヒロインの全滅フラグを潰したのに全員病んだ。――庇って魔人化の呪いを受けた俺が「理性が消える前に殺して」と叫んでも、曇った彼女たちは許してくれない。（ノベル）（モンスター文庫）",
-      "price": "0",
+      "price": "850",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-11",
       "is_v1": true,
@@ -13659,7 +13673,7 @@
       "label": "異世界ヒロインファンタジー",
       "category": "マンガ",
       "series": "疎まれ宮女は龍王に愛される（異世界ヒロインファンタジー）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-20",
       "is_v1": true,
@@ -13687,7 +13701,7 @@
       "label": "異世界ヒロインファンタジー",
       "category": "マンガ",
       "series": "狐もふ～転生したら九尾の狐だった私、巫女修行しながらのんびり生きます～（異世界ヒロインファンタジー）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-18",
       "is_v1": true,
@@ -13701,7 +13715,7 @@
       "label": "異世界ヒロインファンタジー",
       "category": "話・連載（マンガ）",
       "series": "狐もふ～転生したら九尾の狐だった私、巫女修行しながらのんびり生きます～　分冊版（異世界ヒロインファンタジー）",
-      "price": "0",
+      "price": "190",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-20",
       "is_v1": true,
@@ -13715,7 +13729,7 @@
       "label": "異世界ヒロインファンタジー",
       "category": "話・連載（マンガ）",
       "series": "孤立していた私が、七聖騎士から一人を選ぶなんて無理です！？　分冊版（異世界ヒロインファンタジー）",
-      "price": "0",
+      "price": "270",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-26",
       "is_v1": true,
@@ -13729,7 +13743,7 @@
       "label": "異世界ヒロインファンタジー",
       "category": "話・連載（マンガ）",
       "series": "酒乱令嬢のやらかし　分冊版（異世界ヒロインファンタジー）",
-      "price": "0",
+      "price": "270",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-26",
       "is_v1": true,
@@ -13743,7 +13757,7 @@
       "label": "異世界ヒロインファンタジー",
       "category": "マンガ",
       "series": "番失格　～運命の相手に捨てられたけど、辺境伯に愛されて幸せです～（異世界ヒロインファンタジー）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-18",
       "is_v1": true,
@@ -13757,7 +13771,7 @@
       "label": "異世界ヒロインファンタジー",
       "category": "話・連載（マンガ）",
       "series": "番失格　～運命の相手に捨てられたけど、辺境伯に愛されて幸せです～　分冊版（異世界ヒロインファンタジー）",
-      "price": "0",
+      "price": "190",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-20",
       "is_v1": true,
@@ -13771,7 +13785,7 @@
       "label": "GCノベルズ",
       "category": "新文芸",
       "series": "「テレポーター ～出来損ないの魔法使いは、いずれ神域へと至る～」シリーズ（GCノベルズ）",
-      "price": "0",
+      "price": "1300",
       "release_date": "2026-11-30",
       "registered_at": "2026-10-28",
       "is_v1": true,
@@ -13785,7 +13799,7 @@
       "label": "LScomic",
       "category": "マンガ",
       "series": "DQNの星に嫁ぎました（LScomic）",
-      "price": "0",
+      "price": "300",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-17",
       "is_v1": true,
@@ -13799,7 +13813,7 @@
       "label": "蒼天コミックス",
       "category": "マンガ",
       "series": "メジロバナの咲く（蒼天コミックス）",
-      "price": "0",
+      "price": "800",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-25",
       "is_v1": true,
@@ -13813,7 +13827,7 @@
       "label": "ビッグコミックス",
       "category": "マンガ",
       "series": "わたしは天国（ビッグコミックス）",
-      "price": "0",
+      "price": "710",
       "release_date": "2026-11-30",
       "registered_at": "2026-11-15",
       "is_v1": true,
@@ -14165,7 +14179,7 @@
       "label": "ZERO-SUMコミックス",
       "category": "話・連載（マンガ）",
       "series": "ジゼル・オデットの流儀　－禍の令嬢と13番目の王子－　【連載版】（ZERO-SUMコミックス）",
-      "price": "150",
+      "price": "0",
       "release_date": "2026-10-01",
       "registered_at": "2026-09-27",
       "is_v1": true,
