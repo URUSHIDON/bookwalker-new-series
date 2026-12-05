@@ -39,7 +39,7 @@
       "release_date": "2027-01-01",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/208a1233110deea6254b84d84e2be6f/t_700x780.jpg"
     },
     {
@@ -179,7 +179,7 @@
       "release_date": "2027-01-03",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/511b6c1a5bd471839649ea3f4845217/t_700x780.jpg"
     },
     {
@@ -207,7 +207,7 @@
       "release_date": "2027-01-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/078a49aed8fe759a0b48b357469d57e/t_700x780.jpg"
     },
     {
@@ -221,7 +221,7 @@
       "release_date": "2027-01-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/736a7210cea6bf9bd04205ce7778fe0/t_700x780.jpg"
     },
     {
@@ -235,7 +235,7 @@
       "release_date": "2027-01-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/e258f10c19d4ffa1664fedbb65c873e/t_700x780.jpg"
     },
     {
@@ -249,7 +249,7 @@
       "release_date": "2027-01-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/339a533b69fa91b8ea46a0bce3b60a3/t_700x780.jpg"
     },
     {
@@ -263,7 +263,7 @@
       "release_date": "2027-01-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/58a84636ad350fb7c04eea2f55ab292/t_700x780.jpg"
     },
     {
@@ -277,7 +277,7 @@
       "release_date": "2027-01-06",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/75ccf3f2271ce19e7746d6866489781/t_700x780.jpg"
     },
     {
@@ -473,7 +473,7 @@
       "release_date": "2027-01-09",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/c266115e05c9159c2742b31901dd168/t_700x780.jpg"
     },
     {
@@ -627,7 +627,7 @@
       "release_date": "2027-01-13",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/7b23d1b165029387df4a7e012a44cd2/t_700x780.jpg"
     },
     {
@@ -669,7 +669,7 @@
       "release_date": "2027-01-14",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/be354b878ab96c8aac4d9442a161df6/t_700x780.jpg"
     },
     {
@@ -711,7 +711,7 @@
       "release_date": "2027-01-14",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/d667d7e5dfdf9fb62446537ae502d53/t_700x780.jpg"
     },
     {
@@ -753,7 +753,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/242ca38492fa749b504b2507c40b581/t_700x780.jpg"
     },
     {
@@ -795,7 +795,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/a611f5986de10eaa194f690ba6d1b76/t_700x780.jpg"
     },
     {
@@ -851,7 +851,7 @@
       "release_date": "2027-01-19",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/c2d1e2b54eecf5ae3e408099a0ced8c/t_700x780.jpg"
     },
     {
@@ -865,7 +865,7 @@
       "release_date": "2027-01-19",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/215a6dc0261dbbabab4f1726b324745/t_700x780.jpg"
     },
     {
@@ -893,7 +893,7 @@
       "release_date": "2027-01-19",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/aff9b4df32193dab0e48818677a558e/t_700x780.jpg"
     },
     {
@@ -1005,7 +1005,7 @@
       "release_date": "2027-01-21",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/452bb62a6f40029975492d856402929/t_700x780.jpg"
     },
     {
@@ -1033,7 +1033,7 @@
       "release_date": "2027-01-21",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/859e8baffbaf1bb67e480ca1f1de0fc/t_700x780.jpg"
     },
     {
@@ -1215,7 +1215,7 @@
       "release_date": "2027-01-25",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/1c350c3c5e097084b0472ab67774772/t_700x780.jpg"
     },
     {
@@ -1229,7 +1229,7 @@
       "release_date": "2027-01-25",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/6a5fe3ced4a08bb6ff48db587b7d791/t_700x780.jpg"
     },
     {
@@ -2533,7 +2533,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/fd64f438c2df2885654639cec34b3fe/t_700x780.jpg"
     },
     {
@@ -2603,7 +2603,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/fbe1de9baf2cd58fcd4312e0e3db127/t_700x780.jpg"
     },
     {
@@ -2645,7 +2645,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/4daf62d71e5ebeb6294de2bfa659988/t_700x780.jpg"
     },
     {
@@ -2841,7 +2841,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/af3b142d492a64bdb848640cbd823a8/t_700x780.jpg"
     },
     {
@@ -2925,7 +2925,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/a5271d79bb14dea1994c7c62f8825fc/t_700x780.jpg"
     },
     {
@@ -3023,7 +3023,7 @@
       "release_date": "2026-12-04",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/af949c9ae17ec09d0143063650ab5f0/t_700x780.jpg"
     },
     {
@@ -3158,12 +3158,12 @@
       "publisher": "夢中文庫",
       "label": "ゆめ☆こみ",
       "category": "話・連載（マンガ）",
-      "series": "冷徹将軍の熱すぎる愛に寒がりメイドは戸惑い中（ゆめ☆こみ）",
+      "series": "冷徹将軍の熱すぎる愛に寒がりメイドは戸惑い中【タテヨミ】（ゆめ☆こみ）",
       "price": "75",
       "release_date": "2026-12-04",
       "registered_at": "2026-11-28",
       "is_v1": true,
-      "is_new_series": false,
+      "is_new_series": true,
       "image": "https://c.bookwalker.jp/841f20cd0452b7b32a4fd57badb87e5/t_700x780.jpg"
     },
     {
@@ -3271,7 +3271,7 @@
       "label": "GANMA！",
       "category": "マンガ",
       "series": "剣聖令嬢（GANMA！）",
-      "price": "0",
+      "price": "630",
       "release_date": "2026-12-06",
       "registered_at": "2026-11-20",
       "is_v1": true,
@@ -3527,7 +3527,7 @@
       "release_date": "2026-12-07",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/e19f34558befe9aefa48e34840becd0/t_700x780.jpg"
     },
     {
@@ -6985,7 +6985,7 @@
       "release_date": "2026-12-10",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/e61082f5263b1590764957629058ccb/t_700x780.jpg"
     },
     {
@@ -7125,7 +7125,7 @@
       "release_date": "2026-12-10",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/da1c240474c92cb9fe4b215eda34ed8/t_700x780.jpg"
     },
     {
@@ -7293,7 +7293,7 @@
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/ee6d3385c959baa8d9463ccee2c454d/t_700x780.jpg"
     },
     {
@@ -7335,7 +7335,7 @@
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/2a9292b404cb8da9ef47aa53a5f6199/t_700x780.jpg"
     },
     {
@@ -7433,7 +7433,7 @@
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/e1b05a00f27b7b9b41463de861468ad/t_700x780.jpg"
     },
     {
@@ -7699,7 +7699,7 @@
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/78f4d0ea1b374f83304df73a48116f6/t_700x780.jpg"
     },
     {
@@ -7755,7 +7755,7 @@
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/411771817d08ad880c4c8a8f7299d12/t_700x780.jpg"
     },
     {
@@ -7881,7 +7881,7 @@
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/ba12005d06ee56904d465f10639be03/t_700x780.jpg"
     },
     {
@@ -7895,7 +7895,7 @@
       "release_date": "2026-12-12",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/ae5bd8438c27f3aa644e524cf14f984/t_700x780.jpg"
     },
     {
@@ -7909,7 +7909,7 @@
       "release_date": "2026-12-12",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/1c4359ccbfce35bdc64dbc6cf3d66d0/t_700x780.jpg"
     },
     {
@@ -8035,7 +8035,7 @@
       "release_date": "2026-12-13",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/f27454fc7ce416835b4b56865382079/t_700x780.jpg"
     },
     {
@@ -8389,6 +8389,20 @@
       "image": "https://c.bookwalker.jp/52bad50081bf60b29d4154b5a45e501/t_700x780.jpg"
     },
     {
+      "title": "宇宙人ペコランの地球裏メシ調査(1)",
+      "url": "https://bookwalker.jp/de06af0f51-e1f2-409d-b540-9e72c17e8c83/",
+      "publisher": "CLLENN",
+      "label": "カルコミ",
+      "category": "マンガ",
+      "series": "宇宙人ペコランの地球裏メシ調査（カルコミ）",
+      "price": "0",
+      "release_date": "2026-12-16",
+      "registered_at": "2026-12-05",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/dee835550b3fc98aac4650f60e0de1b/t_700x780.jpg"
+    },
+    {
       "title": "怨霊日和（１）",
       "url": "https://bookwalker.jp/dec0cd23a9-f76d-4783-818b-094b02858d7b/",
       "publisher": "講談社",
@@ -8399,7 +8413,7 @@
       "release_date": "2026-12-16",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/d4a3920c3d82f39e6d413a71aa6bad1/t_700x780.jpg"
     },
     {
@@ -8413,7 +8427,7 @@
       "release_date": "2026-12-16",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/f368bbcf20526e84c44315765ac471d/t_700x780.jpg"
     },
     {
@@ -8455,7 +8469,7 @@
       "release_date": "2026-12-17",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/e0df4e47f6a5b2b29848c5f738b381b/t_700x780.jpg"
     },
     {
@@ -8469,7 +8483,7 @@
       "release_date": "2026-12-17",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/8ad1cc3db49f6981f94a4b47a614035/t_700x780.jpg"
     },
     {
@@ -8497,7 +8511,7 @@
       "release_date": "2026-12-17",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/ae742c4c0b10b883dc43d3de9fa99a4/t_700x780.jpg"
     },
     {
@@ -8553,7 +8567,7 @@
       "release_date": "2026-12-17",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/f71c95498ede9e8d3241d799c8e1e9f/t_700x780.jpg"
     },
     {
@@ -8609,7 +8623,7 @@
       "release_date": "2026-12-17",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/9ca556910cbf10a3b74791616b20ff6/t_700x780.jpg"
     },
     {
@@ -8693,7 +8707,7 @@
       "release_date": "2026-12-17",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/52d56eb63d42e0881949eac9940605d/t_700x780.jpg"
     },
     {
@@ -8805,7 +8819,7 @@
       "release_date": "2026-12-18",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/e35cebcd41d2f39fe44e665aca20f0e/t_700x780.jpg"
     },
     {
@@ -8987,7 +9001,7 @@
       "release_date": "2026-12-20",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/73fe72ed5978bb818443f2bfb261f6f/t_700x780.jpg"
     },
     {
@@ -9015,7 +9029,7 @@
       "release_date": "2026-12-20",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/b6b4c7c6b2d735b1fe42cb59a360a12/t_700x780.jpg"
     },
     {
@@ -9029,7 +9043,7 @@
       "release_date": "2026-12-20",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/cae2738ba5d2ad83e84289ae05dbe4c/t_700x780.jpg"
     },
     {
@@ -9043,7 +9057,7 @@
       "release_date": "2026-12-20",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/6f84d4bfbb0601ad6c4fbb6a0e2a56b/t_700x780.jpg"
     },
     {
@@ -9309,7 +9323,7 @@
       "release_date": "2026-12-23",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/558f36dbe106869d2d4431c049962c8/t_700x780.jpg"
     },
     {
@@ -9701,7 +9715,7 @@
       "release_date": "2026-12-26",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/2d018aa5ded67fbcba4c2e0e92da71f/t_700x780.jpg"
     },
     {
@@ -9841,7 +9855,7 @@
       "release_date": "2026-12-31",
       "registered_at": "2026-12-05",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/33b941d412c8b08c724952e53a0aba0/t_700x780.jpg"
     }
   ],
