@@ -11,7 +11,7 @@
       "release_date": "2027-01-01",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/635e1298bfabcfb4c846c4e888eb56f/t_700x780.jpg"
     },
     {
@@ -137,7 +137,7 @@
       "release_date": "2027-01-01",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/59f619be04acbcb29444bebf65e77ca/t_700x780.jpg"
     },
     {
@@ -393,6 +393,20 @@
       "image": "https://c.bookwalker.jp/58a84636ad350fb7c04eea2f55ab292/t_700x780.jpg"
     },
     {
+      "title": "お局様！三十路OLの転職１【電子版共通特典付き】",
+      "url": "https://bookwalker.jp/deb0af953e-7676-46bd-993c-c2f34c16d7f3/",
+      "publisher": "一二三書房",
+      "label": "ラワーレコミックス",
+      "category": "マンガ",
+      "series": "お局様！三十路ＯＬの転職（ラワーレコミックス）",
+      "price": "0",
+      "release_date": "2027-01-06",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/74753bbd352f28888243f5e323cf954/t_700x780.jpg"
+    },
+    {
       "title": "流香魔魅の杞憂【単話版】１",
       "url": "https://bookwalker.jp/dee7a8dd29-0bb2-4a5c-bab3-2cd1a24d1adf/",
       "publisher": "大洋図書",
@@ -543,7 +557,7 @@
       "release_date": "2027-01-08",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/84898cd46e3f6db80e45133a43665f6/t_700x780.jpg"
     },
     {
@@ -1035,6 +1049,20 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/215a6dc0261dbbabab4f1726b324745/t_700x780.jpg"
+    },
+    {
+      "title": "シュガーハイに放課後 分冊版 [第1話]",
+      "url": "https://bookwalker.jp/def0f880ef-8e5d-4324-baa3-465c309ff93a/",
+      "publisher": "集英社",
+      "label": "ヤングジャンプコミックスDIGITAL",
+      "category": "話・連載（マンガ）",
+      "series": "シュガーハイに放課後 分冊版（ヤングジャンプコミックスDIGITAL）",
+      "price": "0",
+      "release_date": "2027-01-19",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/dda5c69bc0a9b99aa8451ed4eacc3bd/t_700x780.jpg"
     },
     {
       "title": "手段を選ばない腹黒御曹司はママと息子を求め尽くして離さない～旦那様の執愛は激しすぎてストーカー寸前です～【分冊版】1話",
@@ -2355,6 +2383,20 @@
       "image": "https://c.bookwalker.jp/71a981f82c325d863b4ed8fe0fe06e1/t_700x780.jpg"
     },
     {
+      "title": "グランドジャンプ 2027 No.1",
+      "url": "https://bookwalker.jp/de008df21c-d6e1-43c2-ac31-a8795a626fef/",
+      "publisher": "集英社",
+      "label": "グランドジャンプ",
+      "category": "マンガ",
+      "series": "グランドジャンプ",
+      "price": "445",
+      "release_date": "2026-12-02",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": false,
+      "image": "https://c.bookwalker.jp/anne/img/common/logo200.png"
+    },
+    {
       "title": "ここだけの話……とグチったら見事に婚約者候補から外されました【分冊版】1",
       "url": "https://bookwalker.jp/de2e9556bd-f463-47ed-a470-36f724ce7000/",
       "publisher": "クリーク・アンド・リバー社",
@@ -2725,7 +2767,7 @@
       "label": "RYU COMICS",
       "category": "話・連載（マンガ）",
       "series": "うまギャル！　～オーナーブリーダーはじめました～【単話版】（RYU COMICS）",
-      "price": "150",
+      "price": "75",
       "release_date": "2026-12-04",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -3173,7 +3215,7 @@
       "label": "RYU COMICS",
       "category": "話・連載（マンガ）",
       "series": "ブービームービー【単話版】（RYU COMICS）",
-      "price": "120",
+      "price": "60",
       "release_date": "2026-12-04",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -7321,7 +7363,7 @@
       "release_date": "2026-12-10",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/2501fff07572779a2c4693df0f9bf6b/t_700x780.jpg"
     },
     {
@@ -7475,7 +7517,7 @@
       "release_date": "2026-12-10",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/643b994a3d3b8e96384193cf65311cb/t_700x780.jpg"
     },
     {
@@ -7503,7 +7545,7 @@
       "release_date": "2026-12-10",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/00ce96dc87ebbc8e96493a16dddfb47/t_700x780.jpg"
     },
     {
@@ -7559,7 +7601,7 @@
       "release_date": "2026-12-10",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/6a8f07cc5345f48ee2473709968a569/t_700x780.jpg"
     },
     {
@@ -7601,7 +7643,7 @@
       "release_date": "2026-12-10",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/bca83d33f7cee6ac6143dce2abf48b4/t_700x780.jpg"
     },
     {
@@ -7643,7 +7685,7 @@
       "release_date": "2026-12-10",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/3c6a3fe550d0c0b04f47482763a5788/t_700x780.jpg"
     },
     {
@@ -7667,7 +7709,7 @@
       "label": ".FiZZ",
       "category": "話・連載（マンガ）",
       "series": "愛がなくても、あなたは私を選んでくれますか？（.FiZZ）",
-      "price": "0",
+      "price": "150",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-01",
       "is_v1": true,
@@ -7681,7 +7723,7 @@
       "label": "少年ブレイブ",
       "category": "マンガ",
       "series": "アウトデイズシリーズ（少年ブレイブ）",
-      "price": "0",
+      "price": "705",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-03",
       "is_v1": true,
@@ -7709,7 +7751,7 @@
       "label": ".FiZZ",
       "category": "マンガ",
       "series": "五つ星のフィアンセ【電子単行本】（.FiZZ）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-01",
       "is_v1": true,
@@ -7723,11 +7765,11 @@
       "label": "RYU COMICS",
       "category": "マンガ",
       "series": "うまギャル！　～オーナーブリーダーはじめました～（RYU COMICS）",
-      "price": "0",
+      "price": "790",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/30564d442b347fb1c0471b98194f953/t_700x780.jpg"
     },
     {
@@ -7737,7 +7779,7 @@
       "label": "トレモア・リアルラブ",
       "category": "マンガ",
       "series": "園内サレ妻 ～裏切り夫に制裁を～（トレモア・リアルラブ）",
-      "price": "0",
+      "price": "150",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-20",
       "is_v1": true,
@@ -7751,7 +7793,7 @@
       "label": "COMICアンブル",
       "category": "マンガ",
       "series": "ガチャシリーズ（COMICアンブル）",
-      "price": "0",
+      "price": "150",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -7779,7 +7821,7 @@
       "label": "トレモア・リアルラブ",
       "category": "マンガ",
       "series": "回避型彼氏に見切りをつけたら、ハイスペ同期に求婚されました（トレモア・リアルラブ）",
-      "price": "0",
+      "price": "150",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-20",
       "is_v1": true,
@@ -7793,7 +7835,7 @@
       "label": "マンガワンコミックス",
       "category": "マンガ",
       "series": "かくして季節はアオを知る（マンガワンコミックス）",
-      "price": "0",
+      "price": "690",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -7807,7 +7849,7 @@
       "label": "マンガワンコミックス",
       "category": "マンガ",
       "series": "かくて謀反の冬は去り（マンガワンコミックス）",
-      "price": "0",
+      "price": "840",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -7821,12 +7863,12 @@
       "label": "BE・LOVE",
       "category": "話・連載（マンガ）",
       "series": "カフネ　分冊版（BE・LOVE）",
-      "price": "0",
+      "price": "200",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-02",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/dff9df581e7891b26e4a5077d0a3ade/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/5fa9eff700f2f4b21e4f3b1503400f0/t_700x780.jpg"
     },
     {
       "title": "臥竜のアルティメット【タテヨミ】 第1話 究極のスポーツ",
@@ -7849,12 +7891,26 @@
       "label": "アース・スターコミックス",
       "category": "マンガ",
       "series": "貴婦人たちの噂話は今日も楽しい　～伯爵令嬢は華麗に運命を覆す～（アース・スターコミックス）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/e1b05a00f27b7b9b41463de861468ad/t_700x780.jpg"
+    },
+    {
+      "title": "きみと光さす食卓で【分冊版】　1",
+      "url": "https://bookwalker.jp/de83905c74-b1ab-40ad-9692-8f1e79f1b6f2/",
+      "publisher": "KADOKAWA",
+      "label": "ビームコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "きみと光さす食卓で【分冊版】（ビームコミックス）",
+      "price": "0",
+      "release_date": "2026-12-11",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/bcc427b2369499bac64abec7f937fca/t_700x780.jpg"
     },
     {
       "title": "今日からはじめる錬金生活 ～家から追い出されたので王都の片隅で錬金術店はじめました～ コミック版（分冊版）　【第1話】",
@@ -7877,7 +7933,7 @@
       "label": "マンガワンコミックス",
       "category": "マンガ",
       "series": "供物のヴァンテ（マンガワンコミックス）",
-      "price": "0",
+      "price": "690",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -7933,7 +7989,7 @@
       "label": "ガンガンコミックスONLINE",
       "category": "マンガ",
       "series": "こんなはずじゃなかった～無理やり後宮に嫁がされた私が、後宮改革を成し遂げる～（ガンガンコミックスONLINE）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-01",
       "is_v1": true,
@@ -7947,7 +8003,7 @@
       "label": "マンガワンコミックス",
       "category": "マンガ",
       "series": "サブソング（マンガワンコミックス）",
-      "price": "0",
+      "price": "710",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -7961,12 +8017,26 @@
       "label": "ビームコミックス",
       "category": "マンガ",
       "series": "SUG★R -シュガー-（ビームコミックス）",
-      "price": "0",
+      "price": "940",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-01",
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/e0375287979438a5a045e76b842f2d3/t_700x780.jpg"
+    },
+    {
+      "title": "SUG★R -シュガー-【分冊版】　1",
+      "url": "https://bookwalker.jp/def74399d7-e4f8-4a8d-a601-0b3542008e59/",
+      "publisher": "KADOKAWA",
+      "label": "ビームコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "SUG★R -シュガー-【分冊版】（ビームコミックス）",
+      "price": "0",
+      "release_date": "2026-12-11",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/2167ea73595d93b7b242ff9f0879e4a/t_700x780.jpg"
     },
     {
       "title": "邪術呪術除術 1",
@@ -7989,7 +8059,7 @@
       "label": "まんがタイムKRコミックス",
       "category": "マンガ",
       "series": "だめユニ！～だめだめなユニコーン娘を召喚してしまいました～（まんがタイムKRコミックス）",
-      "price": "0",
+      "price": "700",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-11",
       "is_v1": true,
@@ -8003,7 +8073,7 @@
       "label": "Love Silky",
       "category": "話・連載（マンガ）",
       "series": "月が綺麗ですね［1話売り］",
-      "price": "0",
+      "price": "100",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-05",
       "is_v1": true,
@@ -8017,7 +8087,7 @@
       "label": "COMICアンブル",
       "category": "マンガ",
       "series": "虎と羊（COMICアンブル）",
-      "price": "0",
+      "price": "150",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-03",
       "is_v1": true,
@@ -8031,12 +8101,26 @@
       "label": "ビームコミックス",
       "category": "マンガ",
       "series": "虎はメイドに牙がたたない（ビームコミックス）",
-      "price": "0",
+      "price": "900",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-01",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/6b7447a7738ec6bd3947552ba69988e/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/anne/img/common/logo200.png"
+    },
+    {
+      "title": "虎はメイドに牙がたたない【分冊版】　1",
+      "url": "https://bookwalker.jp/de07c4f8ca-a4c3-448c-80f1-43e74279095e/",
+      "publisher": "KADOKAWA",
+      "label": "ビームコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "虎はメイドに牙がたたない【分冊版】（ビームコミックス）",
+      "price": "0",
+      "release_date": "2026-12-11",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": ""
     },
     {
       "title": "と～ふのあわこ（１）",
@@ -8045,7 +8129,7 @@
       "label": "マンガワンコミックス",
       "category": "マンガ",
       "series": "と～ふのあわこ（マンガワンコミックス）",
-      "price": "0",
+      "price": "790",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -8059,7 +8143,7 @@
       "label": "ガンガンコミックスONLINE",
       "category": "マンガ",
       "series": "流され令嬢に贈る負け犬王子からの本気のラブソング（ガンガンコミックスONLINE）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-01",
       "is_v1": true,
@@ -8073,12 +8157,26 @@
       "label": "ビッグコミックス",
       "category": "マンガ",
       "series": "何の怪異かわかりません（ビッグコミックス）",
-      "price": "0",
+      "price": "690",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/4e658290812784889e4bb194a4e887f/t_700x780.jpg"
+    },
+    {
+      "title": "ニンジャスレイヤー カラーライズ版【分冊版】　1",
+      "url": "https://bookwalker.jp/de44fdb084-f8c0-4b60-9a67-4c667d76494d/",
+      "publisher": "KADOKAWA",
+      "label": "角川コミックス・エース",
+      "category": "話・連載（マンガ）",
+      "series": "ニンジャスレイヤー カラーライズ版【分冊版】（角川コミックス・エース）",
+      "price": "0",
+      "release_date": "2026-12-11",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/2472961dfff879bed74dd55efed06cc/t_700x780.jpg"
     },
     {
       "title": "noicomiもっと俺に堕ちてこい1巻",
@@ -8091,7 +8189,7 @@
       "release_date": "2026-12-11",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/c7f56a5085f5b898a74d4c86066e70f/t_700x780.jpg"
     },
     {
@@ -8101,7 +8199,7 @@
       "label": "COMICアンブル",
       "category": "マンガ",
       "series": "ハイスペ姉妹は、がんばるキミをわからせたい。（COMICアンブル）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -8115,7 +8213,7 @@
       "label": "サンデーうぇぶりコミックス",
       "category": "マンガ",
       "series": "初恋あるごりずむ（サンデーうぇぶりコミックス）",
-      "price": "0",
+      "price": "690",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -8129,7 +8227,7 @@
       "label": "パルシィ",
       "category": "マンガ",
       "series": "初恋と青い嘘（パルシィ）",
-      "price": "0",
+      "price": "540",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -8143,12 +8241,12 @@
       "label": "パルシィ",
       "category": "話・連載（マンガ）",
       "series": "初恋と青い嘘　分冊版（パルシィ）",
-      "price": "0",
+      "price": "140",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-28",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/35b1df1e6b34a88dee4b8fe82cf3724/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/ceffe743a4d1709eac472a514886cdc/t_700x780.jpg"
     },
     {
       "title": "はれのひけのひ～はんなり女将大内さん～　１巻",
@@ -8157,12 +8255,26 @@
       "label": "まんがタイムKRコミックス",
       "category": "マンガ",
       "series": "はれのひけのひ～はんなり女将大内さん～（まんがタイムKRコミックス）",
-      "price": "0",
+      "price": "700",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-11",
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/1ce5a64c0fddb9aa894b638646b01e0/t_700x780.jpg"
+    },
+    {
+      "title": "ビッグコミックスペリオール 2027年1号（2026年12月11日発売）",
+      "url": "https://bookwalker.jp/de1fee42dd-7e6b-440d-b69f-948cfd161582/",
+      "publisher": "小学館",
+      "label": "ビッグコミックスペリオール",
+      "category": "マンガ",
+      "series": "ビッグコミックスペリオール",
+      "price": "464",
+      "release_date": "2026-12-11",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": false,
+      "image": "https://c.bookwalker.jp/dbfa19e83cc273a7ef41f29d88f4406/t_700x780.jpg"
     },
     {
       "title": "FIGHT！ 1",
@@ -8171,7 +8283,7 @@
       "label": "クイーンズセレクション",
       "category": "マンガ",
       "series": "FIGHT！（クイーンズセレクション）",
-      "price": "0",
+      "price": "600",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-11",
       "is_v1": true,
@@ -8185,7 +8297,7 @@
       "label": "comipo comics",
       "category": "マンガ",
       "series": "マイペース忍者イヅ々ちゃん【電子単行本】（comipo comics）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -8199,12 +8311,12 @@
       "label": "なかよし",
       "category": "話・連載（マンガ）",
       "series": "漫画版　虎に翼　分冊版（なかよし）",
-      "price": "0",
+      "price": "250",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-03",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/5df5eec42d875d82e9413d17b59d9b5/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/37fc57c6174d01b7ea4945eb209cc24/t_700x780.jpg"
     },
     {
       "title": "宮倉ぼたんのスキャンダル（１）",
@@ -8213,7 +8325,7 @@
       "label": "サンデーうぇぶりコミックス",
       "category": "マンガ",
       "series": "宮倉ぼたんのスキャンダル（サンデーうぇぶりコミックス）",
-      "price": "0",
+      "price": "690",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -8227,11 +8339,11 @@
       "label": "noicomi",
       "category": "マンガ",
       "series": "もっと俺に堕ちてこい（noicomi）",
-      "price": "0",
+      "price": "500",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/acbdb88e875d908bab4471eec5e6716/t_700x780.jpg"
     },
     {
@@ -8255,7 +8367,7 @@
       "label": "マンガワンコミックス",
       "category": "マンガ",
       "series": "紅葉と紅葉（マンガワンコミックス）",
-      "price": "0",
+      "price": "690",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-27",
       "is_v1": true,
@@ -8269,7 +8381,7 @@
       "label": "ガンガンコミックスONLINE",
       "category": "マンガ",
       "series": "陽キャが陰キャに恋をした話（ガンガンコミックスONLINE）",
-      "price": "0",
+      "price": "720",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-01",
       "is_v1": true,
@@ -8283,7 +8395,7 @@
       "label": "ヤングキング",
       "category": "マンガ",
       "series": "リンガフランカDOGs（ヤングキング）",
-      "price": "0",
+      "price": "780",
       "release_date": "2026-12-11",
       "registered_at": "2026-11-03",
       "is_v1": true,
@@ -8325,7 +8437,7 @@
       "label": "BLIC",
       "category": "マンガ",
       "series": "わたしたちは星群です（BLIC）",
-      "price": "0",
+      "price": "200",
       "release_date": "2026-12-11",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -8487,6 +8599,34 @@
       "image": "https://c.bookwalker.jp/f27454fc7ce416835b4b56865382079/t_700x780.jpg"
     },
     {
+      "title": "冥土カフェは今日もにぎやか［1話売り］",
+      "url": "https://bookwalker.jp/de8497e718-fa7c-40e6-954d-c2a0563725a6/",
+      "publisher": "白泉社",
+      "label": "ホラー シルキー",
+      "category": "話・連載（マンガ）",
+      "series": "冥土カフェは今日もにぎやか［1話売り］（ホラー シルキー）",
+      "price": "0",
+      "release_date": "2026-12-13",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/ecf031c6024c539dd54f1573c77c635/t_700x780.jpg"
+    },
+    {
+      "title": "夢やしきへようこそ［1話売り］　～夢人形～",
+      "url": "https://bookwalker.jp/dedff24a2b-4369-44a8-a54e-73e468231c02/",
+      "publisher": "白泉社",
+      "label": "ホラー シルキー",
+      "category": "話・連載（マンガ）",
+      "series": "夢やしきへようこそ［1話売り］（ホラー シルキー）",
+      "price": "0",
+      "release_date": "2026-12-13",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": false,
+      "image": "https://c.bookwalker.jp/3024063b5c7b668352426007ffc3b12/t_700x780.jpg"
+    },
+    {
       "title": "引退した嫌われＳ級冒険者はスローライフに浸りたいのに！　気が付いたら辺境が世界最強の村になっていました１",
       "url": "https://bookwalker.jp/de6d75f6b2-0c92-4f7a-8e8b-3fa79b00fa3b/",
       "publisher": "アルファポリス",
@@ -8498,7 +8638,7 @@
       "registered_at": "2026-11-15",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/d8548ea18edc7396cb4e64759299e28/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/6031c0e930bb8687164f8f2b00abbad/t_700x780.jpg"
     },
     {
       "title": "銀魂 3年Z組銀八先生 とぅぅぅんん！！【タテヨミ】 第五十一講 やっぱり大事なのはマニフェストだと思う(1)",
@@ -8554,7 +8694,7 @@
       "registered_at": "2026-12-01",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/fe9bd774ec540c8afe4835ac6ab1c0b/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/d4035a70535025afa441000aab1dfd5/t_700x780.jpg"
     },
     {
       "title": "しばいづけ　１巻",
@@ -8568,7 +8708,7 @@
       "registered_at": "2026-11-03",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/8d0bf21225525d89c042a3bc349e5e5/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/150c0759a64385956542c3fe66bd95f/t_700x780.jpg"
     },
     {
       "title": "先生の罪と痕　１巻",
@@ -8582,7 +8722,7 @@
       "registered_at": "2026-11-03",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/1c63576d4dd7eaa2f34a8beb0427d49/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/d9148e993c6a1498524208f2b10787a/t_700x780.jpg"
     },
     {
       "title": "その不倫、おいくらですか？～夫に高額請求する方法～　1話「2度目の裏切り」",
@@ -8624,7 +8764,7 @@
       "registered_at": "2026-11-11",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/d02e704502acdbb42543a9325c2b397/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/274305e18965b986f04f224c08cfa82/t_700x780.jpg"
     },
     {
       "title": "魔力ゼロ令嬢の異世界キッチン　１",
@@ -8638,7 +8778,7 @@
       "registered_at": "2026-12-01",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/d14fe215b5554dacf642fa73133d128/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/0b421022a85d709fa347e1509b38d78/t_700x780.jpg"
     },
     {
       "title": "村祀り【合本版】　１",
@@ -8652,7 +8792,7 @@
       "registered_at": "2026-11-11",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/990ca14aea61c280d7449ca7e1b6279/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/7df598872594b1bb654c6b60aebc42e/t_700x780.jpg"
     },
     {
       "title": "オレンジページの名もなき日々おかず　vol.1",
@@ -8665,7 +8805,7 @@
       "release_date": "2026-12-15",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/65d7f8becefbfea7534fd9a37e62436/t_700x780.jpg"
     },
     {
@@ -9715,7 +9855,7 @@
       "release_date": "2026-12-20",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/d1cbc68db6e35dae0f44f14e2a85046/t_700x780.jpg"
     },
     {
@@ -10093,7 +10233,7 @@
       "release_date": "2026-12-23",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/c910c2d79a5641b8044e6740563845f/t_700x780.jpg"
     },
     {
@@ -10205,7 +10345,7 @@
       "release_date": "2026-12-24",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/626dea126516a9a7f044fc05c3d8710/t_700x780.jpg"
     },
     {
@@ -10233,7 +10373,7 @@
       "release_date": "2026-12-24",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/8760ab50c2975bbf4a46bbfc028197b/t_700x780.jpg"
     },
     {
@@ -10303,7 +10443,7 @@
       "release_date": "2026-12-24",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/1076b9bbed0501b41c441dda1977f99/t_700x780.jpg"
     },
     {
@@ -10373,8 +10513,50 @@
       "release_date": "2026-12-25",
       "registered_at": "2026-12-10",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/b9b1c17226ea25a47745cfdd5b5d13e/t_700x780.jpg"
+    },
+    {
+      "title": "あやかしダンジョン配信記１【BOOK☆WALKER限定特典付き】",
+      "url": "https://bookwalker.jp/dea34c5751-7544-4451-bf0f-e724ef1f2b02/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "マンガ",
+      "series": "あやかしダンジョン配信記（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/d44f771529dc589ddd43987e965b6c2/t_700x780.jpg"
+    },
+    {
+      "title": "妹ちゃんの言うとおりにしていたら覇王になっちゃったけど、どうしよう？１【BOOK☆WALKER限定特典付き】",
+      "url": "https://bookwalker.jp/de1ca1968c-f247-4dcd-b285-72ed095d6f4b/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "マンガ",
+      "series": "妹ちゃんの言うとおりにしていたら覇王になっちゃったけど、どうしよう？（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/c12db2d3f9223780a64a3d8029f3244/t_700x780.jpg"
+    },
+    {
+      "title": "「オタクはキモいから無理」と恋人に浮気され振られた夜、オタクに優しいギャルと付き合うことになった１",
+      "url": "https://bookwalker.jp/deaf25053f-ee93-4649-a63b-374bf0f8ee4f/",
+      "publisher": "一二三書房",
+      "label": "ブレイブ文庫",
+      "category": "ライトノベル",
+      "series": "「オタクはキモいから無理」と恋人に浮気され振られた夜、オタクに優しいギャルと付き合うことになった（ブレイブ文庫）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/f293f117f9ca79b45e4d24d7667b812/t_700x780.jpg"
     },
     {
       "title": "おちこぼれ　１巻",
@@ -10391,6 +10573,34 @@
       "image": "https://c.bookwalker.jp/97bdcefd7f9d4bad27469d96c1240ac/t_700x780.jpg"
     },
     {
+      "title": "口約束は果たされた１",
+      "url": "https://bookwalker.jp/de9dc690ef-ae72-4b87-a94e-6c7a86e09ebd/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "マンガ",
+      "series": "口約束は果たされた～辺境伯家の婿は溺愛される～（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/a3118b4c0c621db4cb41b6766b50e9c/t_700x780.jpg"
+    },
+    {
+      "title": "クラス転移でハズレ職を押し付けられた『ガチャ召喚士』、実は異世界最強１",
+      "url": "https://bookwalker.jp/de463d0d41-e574-47ea-8b59-9efd87f38096/",
+      "publisher": "一二三書房",
+      "label": "ブレイブ文庫",
+      "category": "ライトノベル",
+      "series": "クラス転移でハズレ職を押し付けられた『ガチャ召喚士』、実は異世界最強（ブレイブ文庫）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/1872926a628208a3b04f2036e555954/t_700x780.jpg"
+    },
+    {
       "title": "限界OL、恋がしたくてタイムスリップしました。【描き下ろしおまけ付き特装版】 1",
       "url": "https://bookwalker.jp/de4d739950-b132-45eb-8ef1-3e834998a8e1/",
       "publisher": "シーモアコミックス",
@@ -10403,6 +10613,20 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/dc4046eb4b7877a54b498126b42482f/t_700x780.jpg"
+    },
+    {
+      "title": "言葉は分からないが、やたら耳かきが上手い部族に捕まった。１",
+      "url": "https://bookwalker.jp/de6c66965e-9fb9-4537-a292-b20b3a7d2b91/",
+      "publisher": "フランス書院",
+      "label": "ラ・フランスCOMICS",
+      "category": "話・連載（マンガ）",
+      "series": "言葉は分からないが、やたら耳かきが上手い部族に捕まった。【単話版】（ラ・フランスCOMICS）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/cc2b9706fca9a7b9dd4487df792cc5a/t_700x780.jpg"
     },
     {
       "title": "古民家ギャルとリノベ暮らし 1巻",
@@ -10433,6 +10657,20 @@
       "image": "https://c.bookwalker.jp/c406e01b2713fb9c994c8a535ade18f/t_700x780.jpg"
     },
     {
+      "title": "サラリーマン、異世界で飯を食べる１",
+      "url": "https://bookwalker.jp/de44da69f2-d21d-4cb6-99f7-1362bb4747a2/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "マンガ",
+      "series": "サラリーマン、異世界で飯を食べる（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/a8132f116079d093314513a6f914e73/t_700x780.jpg"
+    },
+    {
       "title": "3度目のモテ期はこじらせ男子限定でした 1",
       "url": "https://bookwalker.jp/de5704394a-a642-4092-bb38-70440ca56915/",
       "publisher": "集英社",
@@ -10459,6 +10697,34 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/ac460b32bbf7cda994423bad350765c/t_700x780.jpg"
+    },
+    {
+      "title": "城とドラゴン（１）",
+      "url": "https://bookwalker.jp/de807dccc0-6409-4b5b-b493-bc396dc2dd3c/",
+      "publisher": "小学館",
+      "label": "てんとう虫コミックス",
+      "category": "マンガ",
+      "series": "城とドラゴン（てんとう虫コミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/be7687b3476e0099aa4381ad166568e/t_700x780.jpg"
+    },
+    {
+      "title": "女難にまみれた不幸な男が、女神に出会って救われるまで１",
+      "url": "https://bookwalker.jp/de1cf6dee8-2de9-4708-ab9e-7318e5783658/",
+      "publisher": "一二三書房",
+      "label": "ブレイブ文庫",
+      "category": "ライトノベル",
+      "series": "女難にまみれた不幸な男が、女神に出会って救われるまで（ブレイブ文庫）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/6fc1031ea44631afdb41fd5f59cbc86/t_700x780.jpg"
     },
     {
       "title": "聖女ルリファは年の差なんかに屈しません！（1）",
@@ -10809,6 +11075,90 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/3583b498b3f334aac146e1589c32c44/t_700x780.jpg"
+    },
+    {
+      "title": "異世界喫茶ハルシオンへようこそ！　1",
+      "url": "https://bookwalker.jp/de19007418-efea-4b6c-8b03-c4706bca1f67/",
+      "publisher": "KADOKAWA",
+      "label": "アライブ＋",
+      "category": "マンガ",
+      "series": "異世界喫茶ハルシオンへようこそ！（アライブ＋）",
+      "price": "0",
+      "release_date": "2026-12-28",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/f283344fef4de0aad345f389788e4af/t_700x780.jpg"
+    },
+    {
+      "title": "異世界ラストラウンド　１",
+      "url": "https://bookwalker.jp/de98c79ae4-8c92-406e-ac38-950a5e8f2f45/",
+      "publisher": "主婦の友社",
+      "label": "ヒーロー文庫",
+      "category": "ライトノベル",
+      "series": "異世界ラストラウンド（ヒーロー文庫）",
+      "price": "0",
+      "release_date": "2026-12-28",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/349098548414b19b33441d55e6df9d2/t_700x780.jpg"
+    },
+    {
+      "title": "十文字くんしか見えない!!　1",
+      "url": "https://bookwalker.jp/deb57fa303-148c-4316-9a3b-bdba74bb3bd2/",
+      "publisher": "KADOKAWA",
+      "label": "アライブ＋",
+      "category": "マンガ",
+      "series": "十文字くんしか見えない!!（アライブ＋）",
+      "price": "0",
+      "release_date": "2026-12-28",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/11f87526e69498a7914d63a11b4d9b6/t_700x780.jpg"
+    },
+    {
+      "title": "絶華の契り　仮初め呪術師夫婦は後宮を駆ける 1",
+      "url": "https://bookwalker.jp/de902dce02-b890-499e-8bbb-f916069b3b5d/",
+      "publisher": "KADOKAWA",
+      "label": "B's-LOG COMICS",
+      "category": "マンガ",
+      "series": "絶華の契り（B's-LOG COMICS）",
+      "price": "0",
+      "release_date": "2026-12-28",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/f2c36d8117ee198a264dfe1cdc36489/t_700x780.jpg"
+    },
+    {
+      "title": "バーチャル美少年ダンジョンチューバー　１",
+      "url": "https://bookwalker.jp/dea873c4db-4cec-4631-9a8c-ebe3aaa268c3/",
+      "publisher": "主婦の友社",
+      "label": "ヒーロー文庫",
+      "category": "ライトノベル",
+      "series": "バーチャル美少年ダンジョンチューバー（ヒーロー文庫）",
+      "price": "0",
+      "release_date": "2026-12-28",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/c126dc7071a9cb9ef64bfa238d4ca59/t_700x780.jpg"
+    },
+    {
+      "title": "私の魔法使い　虐げられた少女は美しき王弟殿下に見初められる 1",
+      "url": "https://bookwalker.jp/dec8760252-09de-4b8c-b4a8-18996e55a29b/",
+      "publisher": "KADOKAWA",
+      "label": "B's-LOG COMICS",
+      "category": "マンガ",
+      "series": "私の魔法使い（B's-LOG COMICS）",
+      "price": "0",
+      "release_date": "2026-12-28",
+      "registered_at": "2026-12-11",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/3fbaf6f33a714cae264769727a1e612/t_700x780.jpg"
     },
     {
       "title": "黒月しおは発情（ムラムラ）したくない(1)",
@@ -11519,7 +11869,7 @@
       "label": "REXコミックス",
       "category": "話・連載（マンガ）",
       "series": "ムラムラしてしまう呪いの妖刀と一緒に異世界へ迷い込んでしまった件　-元の世界へ帰るために奴隷を率いてハーレムパーティでダンジョン攻略します-　【連載版】（REXコミックス）",
-      "price": "0",
+      "price": "150",
       "release_date": "2026-11-01",
       "registered_at": "2026-10-27",
       "is_v1": true,
@@ -15285,7 +15635,7 @@
       "label": "noicomi",
       "category": "話・連載（マンガ）",
       "series": "noicomi黒鴉と花嫁（noicomi）",
-      "price": "150",
+      "price": "0",
       "release_date": "2026-11-13",
       "registered_at": "2026-10-01",
       "is_v1": true,
@@ -15299,7 +15649,7 @@
       "label": "noicomi",
       "category": "話・連載（マンガ）",
       "series": "noicomiクールな葉澄くんが激重男子だった話",
-      "price": "120",
+      "price": "0",
       "release_date": "2026-11-13",
       "registered_at": "2026-11-10",
       "is_v1": true,
@@ -15313,7 +15663,7 @@
       "label": "noicomi",
       "category": "話・連載（マンガ）",
       "series": "noicomiみにくい人魚の契り婚",
-      "price": "150",
+      "price": "0",
       "release_date": "2026-11-13",
       "registered_at": "2026-11-10",
       "is_v1": true,
@@ -15327,7 +15677,7 @@
       "label": "noicomi",
       "category": "話・連載（マンガ）",
       "series": "noicomi黄泉がえりの花嫁～九回死んだ私が鬼神様と幸せになるまで～（noicomi）",
-      "price": "150",
+      "price": "0",
       "release_date": "2026-11-13",
       "registered_at": "2026-10-01",
       "is_v1": true,
@@ -20059,7 +20409,7 @@
       "label": "ルネッタコミックス",
       "category": "話・連載（マンガ）",
       "series": "秘めし恋、燃ゆ ～大正浪漫ジュリエット～【分冊版】（ルネッタコミックス）",
-      "price": "75",
+      "price": "150",
       "release_date": "2026-11-27",
       "registered_at": "2026-10-22",
       "is_v1": true,
@@ -20227,7 +20577,7 @@
       "label": "グラストCOMICS",
       "category": "話・連載（マンガ）",
       "series": "勇者、かくあるべき～努力を嘲笑う天才達を、魔法を奪って操る【魔法干渉】で黙らせる～【分冊版】（グラストCOMICS）",
-      "price": "0",
+      "price": "150",
       "release_date": "2026-11-27",
       "registered_at": "2026-11-25",
       "is_v1": true,
