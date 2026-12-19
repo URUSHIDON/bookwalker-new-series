@@ -137,7 +137,7 @@
       "release_date": "2027-01-01",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/7fcfedaab16883928840d1a36da4bf5/t_700x780.jpg"
     },
     {
@@ -193,7 +193,7 @@
       "release_date": "2027-01-01",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/0bf1430eba289993c748fade526f1c9/t_700x780.jpg"
     },
     {
@@ -277,7 +277,7 @@
       "release_date": "2027-01-01",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/81c374ae84d6ada0e14fd95b447c28a/t_700x780.jpg"
     },
     {
@@ -571,7 +571,7 @@
       "release_date": "2027-01-06",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/25dbc2574d9b5da81b4bdadc48f71e8/t_700x780.jpg"
     },
     {
@@ -599,7 +599,7 @@
       "release_date": "2027-01-06",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/19a04b86606bf9a21b46923b81c8845/t_700x780.jpg"
     },
     {
@@ -613,7 +613,7 @@
       "release_date": "2027-01-06",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/77340779701f748b6948c74093480c9/t_700x780.jpg"
     },
     {
@@ -1075,7 +1075,7 @@
       "release_date": "2027-01-10",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/699999999/t_700x780.jpg"
     },
     {
@@ -1089,7 +1089,7 @@
       "release_date": "2027-01-10",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/699999999/t_700x780.jpg"
     },
     {
@@ -1103,7 +1103,7 @@
       "release_date": "2027-01-10",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/212116b844c1f392e341be3651aad4b/t_700x780.jpg"
     },
     {
@@ -1131,7 +1131,7 @@
       "release_date": "2027-01-10",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/699999999/t_700x780.jpg"
     },
     {
@@ -1159,7 +1159,7 @@
       "release_date": "2027-01-10",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/699999999/t_700x780.jpg"
     },
     {
@@ -1173,7 +1173,7 @@
       "release_date": "2027-01-10",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/699999999/t_700x780.jpg"
     },
     {
@@ -1425,7 +1425,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/cec1d16853a51295a44d95f30c02b7e/t_700x780.jpg"
     },
     {
@@ -1509,7 +1509,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/8919268b3a3cc38dce4409e11628652/t_700x780.jpg"
     },
     {
@@ -1611,6 +1611,34 @@
       "image": "https://c.bookwalker.jp/7cd3a458a920d78ea742a36bebd7088/t_700x780.jpg"
     },
     {
+      "title": "不倫探偵～夫追放だけで本当に満足ですか？～(1)",
+      "url": "https://bookwalker.jp/de70f142a7-f6c9-497f-88f3-218ebb826487/",
+      "publisher": "マンガボックス",
+      "label": "コミックMELO",
+      "category": "マンガ",
+      "series": "不倫探偵～夫追放だけで本当に満足ですか？～（コミックMELO）",
+      "price": "0",
+      "release_date": "2027-01-17",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/b43239f529ccfd8395438e044c29dd9/t_700x780.jpg"
+    },
+    {
+      "title": "不倫探偵～夫追放だけで本当に満足ですか？～【分冊版】1",
+      "url": "https://bookwalker.jp/de709b736c-9754-4e29-91f6-4302e3be47a6/",
+      "publisher": "マンガボックス",
+      "label": "コミックMELO",
+      "category": "話・連載（マンガ）",
+      "series": "不倫探偵～夫追放だけで本当に満足ですか？～【分冊版】（コミックMELO）",
+      "price": "0",
+      "release_date": "2027-01-17",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/4feef13909b308935e4ea61c413b795/t_700x780.jpg"
+    },
+    {
       "title": "「私は悪役令嬢で、ヒロインはあちらの方ですよ？」人類最強のヤンデレサイコお兄様に執着→溺愛されています！？【かきおろし小説付】　（1）",
       "url": "https://bookwalker.jp/def39ee35d-e59f-4cec-9cc7-350624f1aafd/",
       "publisher": "ぶんか社",
@@ -1707,6 +1735,20 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/633484a3813c7a893e49adb3821bdbb/t_700x780.jpg"
+    },
+    {
+      "title": "ある日突然、夫が愛人を連れてくるものですから… 【完全版】1",
+      "url": "https://bookwalker.jp/de05e03e23-d67e-4d20-84d2-d07e8f40df57/",
+      "publisher": "クリーク・アンド・リバー社",
+      "label": "――",
+      "category": "マンガ",
+      "series": "ある日突然、夫が愛人を連れてくるものですから… 【完全版】（クリーク・アンド・リバー社）",
+      "price": "0",
+      "release_date": "2027-01-20",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/b11b0e48421bcf9b064e1d71840d820/t_700x780.jpg"
     },
     {
       "title": "オーロラビジョンにご注目 1",
@@ -2069,7 +2111,7 @@
       "release_date": "2027-01-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/f648a19fb6db4c8b454a6a20cdb1f90/t_700x780.jpg"
     },
     {
@@ -2083,7 +2125,7 @@
       "release_date": "2027-01-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/92b14717680d15b29d4212d7bade9e2/t_700x780.jpg"
     },
     {
@@ -2097,7 +2139,7 @@
       "release_date": "2027-01-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/1e5c80ccb40c06870b4199f687dacad/t_700x780.jpg"
     },
     {
@@ -2125,7 +2167,7 @@
       "release_date": "2027-01-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/d93f8468310d73a43d4de3627697f72/t_700x780.jpg"
     },
     {
@@ -2139,7 +2181,7 @@
       "release_date": "2027-01-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/14d2647de6f4c291bf4041ce7b3d7db/t_700x780.jpg"
     },
     {
@@ -2209,7 +2251,7 @@
       "release_date": "2027-01-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/23139933c09dec8d60404a77b8f5b8b/t_700x780.jpg"
     },
     {
@@ -2377,7 +2419,7 @@
       "release_date": "2027-01-29",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/990659729853f1a1514fa4e831ab82e/t_700x780.jpg"
     },
     {
@@ -2433,7 +2475,7 @@
       "release_date": "2027-01-29",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/bc3091b76df597bdb2421cb3a691c72/t_700x780.jpg"
     },
     {
@@ -2447,7 +2489,7 @@
       "release_date": "2027-01-29",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/ca8e0a641b722080f149ff2a468ab8b/t_700x780.jpg"
     },
     {
@@ -12137,7 +12179,7 @@
       "release_date": "2026-12-19",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/f477d323e1e6b1bc1c48a3671c14592/t_700x780.jpg"
     },
     {
@@ -12203,12 +12245,26 @@
       "label": "オーバーラップ文庫",
       "category": "ライトノベル",
       "series": "「入れ替わっていた美少女が、戻ったあともやけに絡んでくる」シリーズ（オーバーラップ文庫）",
-      "price": "0",
+      "price": "770",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-09",
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/1b3283f849df01acbd4a125e3b689f1/t_700x780.jpg"
+    },
+    {
+      "title": "美しき王はバケモノ王妃を愛す 1",
+      "url": "https://bookwalker.jp/de15e7b793-3dad-4604-9d24-7ff386302736/",
+      "publisher": "クリーク・アンド・リバー社",
+      "label": "――",
+      "category": "マンガ",
+      "series": "美しき王はバケモノ王妃を愛す（クリーク・アンド・リバー社）",
+      "price": "0",
+      "release_date": "2026-12-20",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/5c572afc9acc01a9474bdd57360da21/t_700x780.jpg"
     },
     {
       "title": "え？私がぽっちゃり公爵の嫁になるんですか！？彼の素敵なところがわかるのは私だけのようです！【単行本版】１巻",
@@ -12217,7 +12273,7 @@
       "label": "COMICリブラ",
       "category": "マンガ",
       "series": "え？ 私がぽっちゃり公爵の嫁になるんですか！？ 彼の素敵なところが分かるのは私だけのようです！（COMICリブラ）",
-      "price": "0",
+      "price": "600",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-10",
       "is_v1": true,
@@ -12231,7 +12287,7 @@
       "label": "オーバーラップノベルス",
       "category": "新文芸",
       "series": "「加護なしの第八王女は、前世が社畜だったので王宮生活がイージーモードにしか見えない」シリーズ（オーバーラップノベルス）",
-      "price": "0",
+      "price": "1400",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-09",
       "is_v1": true,
@@ -12245,7 +12301,7 @@
       "label": "piccomics",
       "category": "マンガ",
       "series": "彼女と野獣（piccomics）",
-      "price": "0",
+      "price": "890",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -12273,7 +12329,7 @@
       "label": "comic E-CLIPSE",
       "category": "話・連載（マンガ）",
       "series": "この身勝手な異世界に復讐を（comic E-CLIPSE）",
-      "price": "0",
+      "price": "200",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -12301,7 +12357,7 @@
       "label": "BE・LOVE",
       "category": "マンガ",
       "series": "それでも離婚しませんか？　～私がモラ男を捨てるまで～（BE・LOVE）",
-      "price": "0",
+      "price": "750",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -12315,12 +12371,12 @@
       "label": "BE・LOVE",
       "category": "話・連載（マンガ）",
       "series": "それでも離婚しませんか？　～私がモラ男を捨てるまで～　分冊版（BE・LOVE）",
-      "price": "0",
+      "price": "250",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-09",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/36611e432fd401a8434bcc4b26c2ca5/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/8d19b098c552b99683447838b189d54/t_700x780.jpg"
     },
     {
       "title": "大正はつこひ夜伽話（１）",
@@ -12329,7 +12385,7 @@
       "label": "姉フレンド",
       "category": "マンガ",
       "series": "大正はつこひ夜伽話（姉フレンド）",
-      "price": "0",
+      "price": "540",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-09",
       "is_v1": true,
@@ -12343,12 +12399,26 @@
       "label": "オーバーラップノベルス",
       "category": "新文芸",
       "series": "「完全手動（フルマニュアル）おじさん、ダンジョンの意思で人間卒業させられてしまう。」シリーズ（オーバーラップノベルス）",
-      "price": "0",
+      "price": "1400",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-09",
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/960878b70a0da686dd4e291fd4b24cb/t_700x780.jpg"
+    },
+    {
+      "title": "魔法捜査官【単話版】 / 1話",
+      "url": "https://bookwalker.jp/de4bf8e1a9-3569-46ff-86b3-88cc58cb0e8c/",
+      "publisher": "デジカタ編集部",
+      "label": "やんのかCOMIC/斬",
+      "category": "話・連載（マンガ）",
+      "series": "魔法捜査官【単話版】（やんのかCOMIC/斬）",
+      "price": "180",
+      "release_date": "2026-12-20",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/4500aa352265f2a887407574ac81145/t_700x780.jpg"
     },
     {
       "title": "むしろかっこつかない君が好き！（１）",
@@ -12357,7 +12427,7 @@
       "label": "デザート",
       "category": "マンガ",
       "series": "むしろかっこつかない君が好き！（デザート）",
-      "price": "0",
+      "price": "540",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-05",
       "is_v1": true,
@@ -12371,7 +12441,7 @@
       "label": "デザート",
       "category": "話・連載（マンガ）",
       "series": "むしろかっこつかない君が好き！　プチデザ（デザート）",
-      "price": "0",
+      "price": "140",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-09",
       "is_v1": true,
@@ -12385,7 +12455,7 @@
       "label": "オーバーラップノベルス",
       "category": "新文芸",
       "series": "「闇ギルドの煙草屋ルイ、またの名を『煙の魔女』」シリーズ（オーバーラップノベルス）",
-      "price": "0",
+      "price": "1400",
       "release_date": "2026-12-20",
       "registered_at": "2026-12-09",
       "is_v1": true,
@@ -12488,7 +12558,7 @@
       "registered_at": "2026-11-01",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/4bd1948dabea47a45e4bf57e9cda3ba/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/069f2fa269861f97184b1d6062f3474/t_700x780.jpg"
     },
     {
       "title": "ＯＮ　ＴＨＥ　ＣＯＲＮＥＲ　Ｖоｌ．１",
@@ -12516,7 +12586,7 @@
       "registered_at": "2026-11-01",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/230b74e3f40877832947b281fa804ca/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/723e7f68f2e0d7af6d4df305e40d19f/t_700x780.jpg"
     },
     {
       "title": "後宮の謎解きはお昼寝のあとで～稀代の怠け巫女、なぜか腹黒皇帝に愛でられています～（コミック） ： 1",
@@ -12572,7 +12642,7 @@
       "registered_at": "2026-12-02",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/07341f9f2a46f2b11949bd6eba758a4/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/edebc1234b838ea87b437d7dcf8431a/t_700x780.jpg"
     },
     {
       "title": "Spotted Flower （1）",
@@ -14140,7 +14210,7 @@
       "registered_at": "2026-12-01",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/3bc78be7a6451080c4466941cc747e0/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/52f26a04121001a4c448d2f2f0f3d39/t_700x780.jpg"
     },
     {
       "title": "第1話　ニューフェイス - (1)",
@@ -14167,7 +14237,7 @@
       "release_date": "2026-12-22",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/b0925a977a8a199630416222c247d97/t_700x780.jpg"
     },
     {
@@ -14294,7 +14364,7 @@
       "registered_at": "2026-12-08",
       "is_v1": true,
       "is_new_series": false,
-      "image": "https://c.bookwalker.jp/bd73e9002c9aedaabf407e3b42a1b06/t_700x780.jpg"
+      "image": "https://c.bookwalker.jp/dc95c4e3a86892985346e0ac9877b8d/t_700x780.jpg"
     },
     {
       "title": "リサイクル人間-殺人鬼の条件- 1話",
@@ -14335,7 +14405,7 @@
       "release_date": "2026-12-23",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/778571432aecd8a76e4bea0d04f457e/t_700x780.jpg"
     },
     {
@@ -14433,7 +14503,7 @@
       "release_date": "2026-12-23",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/df184a8420030aa8334adad235d55e0/t_700x780.jpg"
     },
     {
@@ -14503,7 +14573,7 @@
       "release_date": "2026-12-23",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/6ad82be44edc769746484f9d548cc2f/t_700x780.jpg"
     },
     {
@@ -14965,7 +15035,7 @@
       "release_date": "2026-12-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/fc327f46c82f6d96be45db22d8b0bc1/t_700x780.jpg"
     },
     {
@@ -14983,6 +15053,20 @@
       "image": "https://c.bookwalker.jp/bf1465cc2a376381a14fc43857e6884/t_700x780.jpg"
     },
     {
+      "title": "学年一の金髪碧眼美少女に勉強を教えることになりました【分冊版】１",
+      "url": "https://bookwalker.jp/de6cf93177-2476-4234-a925-d944bb3db994/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "学年一の金髪碧眼美少女に勉強を教えることになりました【分冊版】（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/95022e08d46c9883274ae47714fdd65/t_700x780.jpg"
+    },
+    {
       "title": "Cat Shit One 1巻（ハーパーコリンズ・ジャパン×アルト出版）",
       "url": "https://bookwalker.jp/dee55f9bd9-05c6-4c64-b7bd-35802fac7525/",
       "publisher": "ハーパーコリンズ・ジャパン",
@@ -14993,7 +15077,7 @@
       "release_date": "2026-12-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/a73e92526be6abb3cb4ce8097d7b84d/t_700x780.jpg"
     },
     {
@@ -15007,7 +15091,7 @@
       "release_date": "2026-12-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/21d35a37030753ac894ab57c85e8f41/t_700x780.jpg"
     },
     {
@@ -15105,7 +15189,7 @@
       "release_date": "2026-12-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/719987b55b0ea694f64295752edfc7a/t_700x780.jpg"
     },
     {
@@ -15217,7 +15301,7 @@
       "release_date": "2026-12-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/575cd3aae02caebb3b4f885fdaa67df/t_700x780.jpg"
     },
     {
@@ -15263,6 +15347,20 @@
       "image": "https://c.bookwalker.jp/d15fce2de155eb971b47cfb1b1712dc/t_700x780.jpg"
     },
     {
+      "title": "超貧乏な俺は幼馴染みに買われ、幸せでちょっぴり刺激的な生活を送っています【分冊版】１",
+      "url": "https://bookwalker.jp/deb3b4ebe0-d8ed-482f-beac-229fae6908d2/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "超貧乏な俺は幼馴染みに買われ、幸せでちょっぴり刺激的な生活を送っています【分冊版】（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/98247893b41c90b1b64b1936936efcb/t_700x780.jpg"
+    },
+    {
       "title": "ツナガール！！ 1",
       "url": "https://bookwalker.jp/de6c7e5983-550b-424e-9035-2a46aefb897b/",
       "publisher": "日本文芸社",
@@ -15305,6 +15403,34 @@
       "image": "https://c.bookwalker.jp/8c0d71561af606b56543ffe3f55bd3d/t_700x780.jpg"
     },
     {
+      "title": "隣に住んでる聖女様は俺がキャラデザを担当した大人気VTuberでした【分冊版】１",
+      "url": "https://bookwalker.jp/def5c4ec7a-f3bc-4be5-ae93-50d60556fa03/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "隣に住んでる聖女様は俺がキャラデザを担当した大人気VTuberでした【分冊版】（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/dc64ee607828ffbf72440ec7450105e/t_700x780.jpg"
+    },
+    {
+      "title": "隣に美女が引っ越してきた！アンソロジーコミックVol.１",
+      "url": "https://bookwalker.jp/debf1aa64a-0248-40ca-aca4-5df03df21272/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "マンガ",
+      "series": "隣に美女が引っ越してきた！アンソロジーコミックトナリニビジョガヒッコシテキタアンソロジーコミック（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/39698f6ff2fbf0945244a920c173b0d/t_700x780.jpg"
+    },
+    {
       "title": "豊臣を嗣ぐもの ～名宰相・豊臣秀長の息子による滅亡回避の戦国記～ １",
       "url": "https://bookwalker.jp/de2a601346-4e0d-40bc-9b30-0c92219d3465/",
       "publisher": "マイクロマガジン社",
@@ -15329,8 +15455,22 @@
       "release_date": "2026-12-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/a2e291fc26825e8fd7483da5254064e/t_700x780.jpg"
+    },
+    {
+      "title": "派遣デバッガーの異世界検証譚【分冊版】１",
+      "url": "https://bookwalker.jp/de4302894e-97ec-49c3-a7cc-35a2ea8ccdf5/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "派遣デバッガーの異世界検証譚【分冊版】（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/33ab61ea3c7775acb94402aedf43978/t_700x780.jpg"
     },
     {
       "title": "初恋こじらせ軍人伯爵の暴走愛～私、婚約解消二回の没落令嬢なんですけど！？～【電子単行本版/限定特典付き】1巻",
@@ -15359,6 +15499,20 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/e90fb7bddc03ceacbf4339b5a4e0386/t_700x780.jpg"
+    },
+    {
+      "title": "羽無しのフェリーゼ【分冊版】１",
+      "url": "https://bookwalker.jp/de343f561b-ec0d-4192-9dba-ef2f274ab622/",
+      "publisher": "一二三書房",
+      "label": "ノヴァコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "羽無しのフェリーゼ【分冊版】（ノヴァコミックス）",
+      "price": "0",
+      "release_date": "2026-12-25",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/1c7b60d6765f35a600434fe409c0c84/t_700x780.jpg"
     },
     {
       "title": "復讐の教鞭～先生と僕の個人レッスン～【単話版】(1)",
@@ -15525,7 +15679,7 @@
       "release_date": "2026-12-25",
       "registered_at": "2026-12-18",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/4e709ff31aa0b3914c4b42f77c117a9/t_700x780.jpg"
     },
     {
@@ -15891,6 +16045,20 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/5737c2db1bcee78e844bf12eab8a80f/t_700x780.jpg"
+    },
+    {
+      "title": "【分冊版】最強英雄の異世界復活譚　～寿命で一度死にましたが不死鳥の力で若い姿で蘇り、異世界で無双する～ 1",
+      "url": "https://bookwalker.jp/dee535d07b-d454-4baa-bbef-fbfdf4c71291/",
+      "publisher": "ジーオーティー",
+      "label": "MeDu COMICS",
+      "category": "話・連載（マンガ）",
+      "series": "【分冊版】最強英雄の異世界復活譚　～寿命で一度死にましたが不死鳥の力で若い姿で蘇り、異世界で無双する～（MeDu COMICS）",
+      "price": "0",
+      "release_date": "2026-12-31",
+      "registered_at": "2026-12-19",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/cfd5d0d33c4f56af3f46986c8821786/t_700x780.jpg"
     },
     {
       "title": "百人町キルボックス(1)",
@@ -22261,7 +22429,7 @@
       "release_date": "2026-11-20",
       "registered_at": "2026-11-20",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/8e1de7118392b8ac9c4ceb6af3d680d/t_700x780.jpg"
     },
     {
@@ -23167,7 +23335,7 @@
       "label": "――",
       "category": "マンガ",
       "series": "偽王太子殿下が闇堕ちしそうなので（クリーク・アンド・リバー社）",
-      "price": "200",
+      "price": "0",
       "release_date": "2026-11-20",
       "registered_at": "2026-11-20",
       "is_v1": true,
