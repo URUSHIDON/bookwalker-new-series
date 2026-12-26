@@ -263,7 +263,7 @@
       "release_date": "2027-01-01",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/7d68f10875fa12b0424eeb32557811b/t_700x780.jpg"
     },
     {
@@ -1915,7 +1915,7 @@
       "release_date": "2027-01-13",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/ca1f273defdb0f901f4f989fb282a9f/t_700x780.jpg"
     },
     {
@@ -1929,7 +1929,7 @@
       "release_date": "2027-01-13",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/3187519d851707909849eaa1a209548/t_700x780.jpg"
     },
     {
@@ -1957,7 +1957,7 @@
       "release_date": "2027-01-13",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/4734191db8fc09992e460de728ea9bd/t_700x780.jpg"
     },
     {
@@ -2111,7 +2111,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/919659a9f40cc9832546ecb6585e4f6/t_700x780.jpg"
     },
     {
@@ -2223,7 +2223,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/f6cc76aabb39198bb24f824ade0a560/t_700x780.jpg"
     },
     {
@@ -2293,7 +2293,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/e14c9b547f0aeea12f44e6ba45d9298/t_700x780.jpg"
     },
     {
@@ -2307,7 +2307,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/4536c80e6d7d1a9ace46d46d7846b31/t_700x780.jpg"
     },
     {
@@ -2363,7 +2363,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/602b9ddf02e44aa2c54492205aaddf2/t_700x780.jpg"
     },
     {
@@ -2377,7 +2377,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/4bdc07b38b997da7c4479bf839dd4ae/t_700x780.jpg"
     },
     {
@@ -2405,7 +2405,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/3ee292cf9195089b214b284940f7a1d/t_700x780.jpg"
     },
     {
@@ -2419,7 +2419,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/3dca977444017399734d97c90b73006/t_700x780.jpg"
     },
     {
@@ -2447,7 +2447,7 @@
       "release_date": "2027-01-15",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/3f190e3117e78b90a141310c7a58147/t_700x780.jpg"
     },
     {
@@ -3387,6 +3387,20 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/2d2a04c887bd8b901146a1bed6ed810/t_700x780.jpg"
+    },
+    {
+      "title": "不可解な商品にまつわる議事録 1話",
+      "url": "https://bookwalker.jp/deeba579d2-e916-462b-9c22-7d2d46468f8f/",
+      "publisher": "Freedia(フリーディア)",
+      "label": "テラーコミックス",
+      "category": "話・連載（マンガ）",
+      "series": "不可解な商品にまつわる議事録（テラーコミックス）",
+      "price": "0",
+      "release_date": "2027-01-27",
+      "registered_at": "2026-12-26",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/447c7250318596a0dd49730b374fdc0/t_700x780.jpg"
     },
     {
       "title": "ぼくモン！～僕の相棒モンスターの進化だけ、なんかおかしいんですけど！？～ 1",
@@ -18549,7 +18563,7 @@
       "release_date": "2026-12-26",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/88b6c413522b2c9be14565ac6be1a2a/t_700x780.jpg"
     },
     {
@@ -18591,7 +18605,7 @@
       "release_date": "2026-12-26",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/77f8a24e62879e92e341e4287711c52/t_700x780.jpg"
     },
     {
@@ -18689,7 +18703,7 @@
       "release_date": "2026-12-26",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/017fc1fa69866399bb4d07863aedd76/t_700x780.jpg"
     },
     {
@@ -18703,7 +18717,7 @@
       "release_date": "2026-12-26",
       "registered_at": "2026-12-25",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/5cb4464ff45608b05b4a3a89762414a/t_700x780.jpg"
     },
     {
@@ -18713,12 +18727,54 @@
       "label": "レヴェリス",
       "category": "話・連載（マンガ）",
       "series": "青屋先生、私が漫画編集者になったのは（レヴェリス）",
-      "price": "0",
+      "price": "180",
       "release_date": "2026-12-27",
       "registered_at": "2026-11-27",
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/3583b498b3f334aac146e1589c32c44/t_700x780.jpg"
+    },
+    {
+      "title": "終末の同窓会 第1話",
+      "url": "https://bookwalker.jp/de1cff81fb-fd16-4d20-8365-f7322ff4db40/",
+      "publisher": "ミリオンコミック",
+      "label": "ミリオンコミック",
+      "category": "マンガ",
+      "series": "終末の同窓会（ミリオンコミック）",
+      "price": "0",
+      "release_date": "2026-12-27",
+      "registered_at": "2026-12-26",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/633ff6cd6c5019bbe84254aa960e3af/t_700x780.jpg"
+    },
+    {
+      "title": "青春ブロッサム【コミック版】　１",
+      "url": "https://bookwalker.jp/de628ecc66-8933-4a88-9be1-b91126805561/",
+      "publisher": "主婦の友社",
+      "label": "Rosa Comics",
+      "category": "マンガ",
+      "series": "青春ブロッサム【コミック版】（Rosa Comics）",
+      "price": "1400",
+      "release_date": "2026-12-27",
+      "registered_at": "2026-12-26",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/6064bf7a710a7cae894a3c49346f42e/t_700x780.jpg"
+    },
+    {
+      "title": "超かぐやメシ！ 1話",
+      "url": "https://bookwalker.jp/de0d7b8043-ef6d-40bd-ae75-1fd814a5fef3/",
+      "publisher": "ツインエンジン",
+      "label": "ビビビコミック",
+      "category": "話・連載（マンガ）",
+      "series": "超かぐやメシ！（ビビビコミック）",
+      "price": "70",
+      "release_date": "2026-12-27",
+      "registered_at": "2026-12-26",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/c9b853e9fd122eba084314efb0a99a6/t_700x780.jpg"
     },
     {
       "title": "悪魔家族－デモリア－: 1【電子限定描き下ろし付き】",
