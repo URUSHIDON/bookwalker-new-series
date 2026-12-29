@@ -949,7 +949,7 @@
       "release_date": "2027-01-07",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/e4435c57ea5a43a330407e7d4bb55dc/t_700x780.jpg"
     },
     {
@@ -1341,7 +1341,7 @@
       "release_date": "2027-01-08",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/2a858ec7edbc0b96104c885e0efd1ab/t_700x780.jpg"
     },
     {
@@ -1411,7 +1411,7 @@
       "release_date": "2027-01-08",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/a6ad53f1635417826c48430ae4294a8/t_700x780.jpg"
     },
     {
@@ -1495,7 +1495,7 @@
       "release_date": "2027-01-08",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/7ec529100693848b1a4dd54ec23b087/t_700x780.jpg"
     },
     {
@@ -1565,7 +1565,7 @@
       "release_date": "2027-01-08",
       "registered_at": "2026-12-16",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/0a8ad187d2e245815d4a62db0984385/t_700x780.jpg"
     },
     {
@@ -1607,7 +1607,7 @@
       "release_date": "2027-01-08",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/4fd53e68287e12867942a4c748c598a/t_700x780.jpg"
     },
     {
@@ -1649,7 +1649,7 @@
       "release_date": "2027-01-08",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/c730055cb0eabbabf34b081b4273a69/t_700x780.jpg"
     },
     {
@@ -1747,7 +1747,7 @@
       "release_date": "2027-01-08",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/bd73740d2e12079379400aad80b36ad/t_700x780.jpg"
     },
     {
@@ -1805,6 +1805,20 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/c266115e05c9159c2742b31901dd168/t_700x780.jpg"
+    },
+    {
+      "title": "抱いてもらえますか？ ～田舎の少子化対策で子作りパラダイス～【ソフト版】【フルカラー】【タテヨミ】(1)",
+      "url": "https://bookwalker.jp/deee31aa76-65ed-43f3-9b47-61ea9550886c/",
+      "publisher": "CLLENN(タテヨミ)",
+      "label": "GIGATOON",
+      "category": "話・連載（マンガ）",
+      "series": "抱いてもらえますか？ ～田舎の少子化対策で子作りパラダイス～【ソフト版】【フルカラー】【タテヨミ】（GIGATOON）",
+      "price": "0",
+      "release_date": "2027-01-09",
+      "registered_at": "2026-12-29",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/f081e1b7694e85aa974571546148026/t_700x780.jpg"
     },
     {
       "title": "猫と竜　アニメ化記念特別編　～クロバネと王子～(1)",
@@ -1985,7 +1999,7 @@
       "release_date": "2027-01-12",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/d98d7d31b6ef718fae44ccf1832e97c/t_700x780.jpg"
     },
     {
@@ -2013,7 +2027,7 @@
       "release_date": "2027-01-12",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/ceee372807f9ba9bb040392be673740/t_700x780.jpg"
     },
     {
@@ -2069,7 +2083,7 @@
       "release_date": "2027-01-12",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/bd7e48a4042d1091c54e8bea1869ef2/t_700x780.jpg"
     },
     {
@@ -2237,7 +2251,7 @@
       "release_date": "2027-01-13",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/a5cbfa628a297aadc24ae465f873d19/t_700x780.jpg"
     },
     {
@@ -2251,7 +2265,7 @@
       "release_date": "2027-01-13",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/643a5c05b9b0dd91f647ded60110e8a/t_700x780.jpg"
     },
     {
@@ -2811,7 +2825,7 @@
       "release_date": "2027-01-18",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/9dcdea72ef92a6acc94c15ee11036ce/t_700x780.jpg"
     },
     {
@@ -3021,7 +3035,7 @@
       "release_date": "2027-01-20",
       "registered_at": "2026-12-29",
       "is_v1": true,
-      "is_new_series": true,
+      "is_new_series": false,
       "image": "https://c.bookwalker.jp/c4d7b6c971d30eae1d4c6fcdeb6b695/t_700x780.jpg"
     },
     {
@@ -19517,6 +19531,20 @@
       "is_v1": true,
       "is_new_series": false,
       "image": "https://c.bookwalker.jp/3031929b2bb8d4ac284a30b3b3153de/t_700x780.jpg"
+    },
+    {
+      "title": "だから肉まんを売る【電子単行本】1巻",
+      "url": "https://bookwalker.jp/de35cfdda0-657d-46fc-99d1-9658e0585a39/",
+      "publisher": "ツインエンジン",
+      "label": "ビビビコミック",
+      "category": "マンガ",
+      "series": "だから肉まんを売る【電子単行本】（ビビビコミック）",
+      "price": "756",
+      "release_date": "2026-12-30",
+      "registered_at": "2026-12-29",
+      "is_v1": true,
+      "is_new_series": true,
+      "image": "https://c.bookwalker.jp/d1951a3c029a4a9902408d2f145993c/t_700x780.jpg"
     },
     {
       "title": "愛さないと言ったのに、初恋をこじらせた旦那様が手放してくれません～不遇な聖女は獣人の国で花開く～ 1",
